@@ -1,0 +1,1599 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_488c9ab794cb6649b9e3cc8e76c55a14 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_488c9ab794cb6649b9e3cc8e76c55a14" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_488c9ab794cb6649b9e3cc8e76c55a14 = L.map(
+                "map_488c9ab794cb6649b9e3cc8e76c55a14",
+                {
+                    center: [59.936483307692306, 30.31280697435897],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_b6b7cb3bac0f7ff4450ae10b2fdd096d = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_b6b7cb3bac0f7ff4450ae10b2fdd096d.addTo(map_488c9ab794cb6649b9e3cc8e76c55a14);
+        
+    
+            var marker_5bd5d67c9c8742e224606e018f262d3d = L.marker(
+                [59.924723, 30.338697],
+                {
+}
+            ).addTo(map_488c9ab794cb6649b9e3cc8e76c55a14);
+        
+    
+            var icon_dfe1b11c708f25b0acc2d1670e30fbe5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_50b304d27abd5e0783d0b137c9c52e5c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cb977de20d2734ec27dde58007050a50 = $(`<div id="html_cb977de20d2734ec27dde58007050a50" style="width: 100.0%; height: 100.0%;">Старт: 59.92472, 30.33870</div>`)[0];
+                popup_50b304d27abd5e0783d0b137c9c52e5c.setContent(html_cb977de20d2734ec27dde58007050a50);
+            
+        
+
+        marker_5bd5d67c9c8742e224606e018f262d3d.bindPopup(popup_50b304d27abd5e0783d0b137c9c52e5c)
+        ;
+
+        
+    
+    
+                marker_5bd5d67c9c8742e224606e018f262d3d.setIcon(icon_dfe1b11c708f25b0acc2d1670e30fbe5);
+            
+    
+            var marker_d049d2f248611f379c8ca740306cc364 = L.marker(
+                [59.924326, 30.337682],
+                {
+}
+            ).addTo(map_488c9ab794cb6649b9e3cc8e76c55a14);
+        
+    
+            var icon_ed8835194b98fa3acf3bffb6cf50b6c0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cd76b84ebee5bc7fe6dc6abf933091be = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0352dd630f68d64444c50c6d53e7e63e = $(`<div id="html_0352dd630f68d64444c50c6d53e7e63e" style="width: 100.0%; height: 100.0%;">Точка 2: 59.92433, 30.33768</div>`)[0];
+                popup_cd76b84ebee5bc7fe6dc6abf933091be.setContent(html_0352dd630f68d64444c50c6d53e7e63e);
+            
+        
+
+        marker_d049d2f248611f379c8ca740306cc364.bindPopup(popup_cd76b84ebee5bc7fe6dc6abf933091be)
+        ;
+
+        
+    
+    
+                marker_d049d2f248611f379c8ca740306cc364.setIcon(icon_ed8835194b98fa3acf3bffb6cf50b6c0);
+            
+    
+            var marker_377fe7db55ad002e977da285656328bc = L.marker(
+                [59.92669, 30.332097],
+                {
+}
+            ).addTo(map_488c9ab794cb6649b9e3cc8e76c55a14);
+        
+    
+            var icon_80ba0be9d1e8390e6cdd64ae6ca5f0a5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d2a0670acfeb98531b0c81cc570fc086 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8ec800e51e0ad72754510263b41b3042 = $(`<div id="html_8ec800e51e0ad72754510263b41b3042" style="width: 100.0%; height: 100.0%;">Точка 3: 59.92669, 30.33210</div>`)[0];
+                popup_d2a0670acfeb98531b0c81cc570fc086.setContent(html_8ec800e51e0ad72754510263b41b3042);
+            
+        
+
+        marker_377fe7db55ad002e977da285656328bc.bindPopup(popup_d2a0670acfeb98531b0c81cc570fc086)
+        ;
+
+        
+    
+    
+                marker_377fe7db55ad002e977da285656328bc.setIcon(icon_80ba0be9d1e8390e6cdd64ae6ca5f0a5);
+            
+    
+            var marker_44a1891517ec880d957ecc7d30c09764 = L.marker(
+                [59.926072, 30.330484],
+                {
+}
+            ).addTo(map_488c9ab794cb6649b9e3cc8e76c55a14);
+        
+    
+            var icon_68bddd7b02eabd4182a16df38d3c6099 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_935fbadddec1744a83419c84a291e6da = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_25d4163edc80be6bcd39f3848a310e5e = $(`<div id="html_25d4163edc80be6bcd39f3848a310e5e" style="width: 100.0%; height: 100.0%;">Точка 4: 59.92607, 30.33048</div>`)[0];
+                popup_935fbadddec1744a83419c84a291e6da.setContent(html_25d4163edc80be6bcd39f3848a310e5e);
+            
+        
+
+        marker_44a1891517ec880d957ecc7d30c09764.bindPopup(popup_935fbadddec1744a83419c84a291e6da)
+        ;
+
+        
+    
+    
+                marker_44a1891517ec880d957ecc7d30c09764.setIcon(icon_68bddd7b02eabd4182a16df38d3c6099);
+            
+    
+            var marker_389e14bca643b52bc390ee4d045d0f53 = L.marker(
+                [59.92515, 30.328093],
+                {
+}
+            ).addTo(map_488c9ab794cb6649b9e3cc8e76c55a14);
+        
+    
+            var icon_a9a72213a7358dc74db62c65881dac44 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c5ec614ccb6176b75d9dbb88a7adaadf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6758af68af973cd751c72f3e220c2575 = $(`<div id="html_6758af68af973cd751c72f3e220c2575" style="width: 100.0%; height: 100.0%;">Точка 5: 59.92515, 30.32809</div>`)[0];
+                popup_c5ec614ccb6176b75d9dbb88a7adaadf.setContent(html_6758af68af973cd751c72f3e220c2575);
+            
+        
+
+        marker_389e14bca643b52bc390ee4d045d0f53.bindPopup(popup_c5ec614ccb6176b75d9dbb88a7adaadf)
+        ;
+
+        
+    
+    
+                marker_389e14bca643b52bc390ee4d045d0f53.setIcon(icon_a9a72213a7358dc74db62c65881dac44);
+            
+    
+            var marker_2b5a7b2244f101019be94093407da26d = L.marker(
+                [59.924907, 30.327453],
+                {
+}
+            ).addTo(map_488c9ab794cb6649b9e3cc8e76c55a14);
+        
+    
+            var icon_1a25865943390434905aa35853cf76c7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_82d727bba6c9b272a5271f8b054bc393 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ef4e6085351adb536fc505f0a8b4cc56 = $(`<div id="html_ef4e6085351adb536fc505f0a8b4cc56" style="width: 100.0%; height: 100.0%;">Точка 6: 59.92491, 30.32745</div>`)[0];
+                popup_82d727bba6c9b272a5271f8b054bc393.setContent(html_ef4e6085351adb536fc505f0a8b4cc56);
+            
+        
+
+        marker_2b5a7b2244f101019be94093407da26d.bindPopup(popup_82d727bba6c9b272a5271f8b054bc393)
+        ;
+
+        
+    
+    
+                marker_2b5a7b2244f101019be94093407da26d.setIcon(icon_1a25865943390434905aa35853cf76c7);
+            
+    
+            var marker_15df719bf05d3f93010fbe4fefd74b6b = L.marker(
+                [59.925408, 30.326673],
+                {
+}
+            ).addTo(map_488c9ab794cb6649b9e3cc8e76c55a14);
+        
+    
+            var icon_696b7f1c603f7a685d842338360f75ea = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_512ae587bc847feeb1f506e155404716 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bd991ff27f3c32d87dc216002c5e868b = $(`<div id="html_bd991ff27f3c32d87dc216002c5e868b" style="width: 100.0%; height: 100.0%;">Точка 7: 59.92541, 30.32667</div>`)[0];
+                popup_512ae587bc847feeb1f506e155404716.setContent(html_bd991ff27f3c32d87dc216002c5e868b);
+            
+        
+
+        marker_15df719bf05d3f93010fbe4fefd74b6b.bindPopup(popup_512ae587bc847feeb1f506e155404716)
+        ;
+
+        
+    
+    
+                marker_15df719bf05d3f93010fbe4fefd74b6b.setIcon(icon_696b7f1c603f7a685d842338360f75ea);
+            
+    
+            var marker_8765323b2209fb40943e4b2d5ff7dd80 = L.marker(
+                [59.928502, 30.322051],
+                {
+}
+            ).addTo(map_488c9ab794cb6649b9e3cc8e76c55a14);
+        
+    
+            var icon_9e3c0182536de67e495ccb0cd3f95a2b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f048960f0005ae0f6a66bb8d1da11f1f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_02040c7eda21d72c343c758a29cc7c27 = $(`<div id="html_02040c7eda21d72c343c758a29cc7c27" style="width: 100.0%; height: 100.0%;">Точка 8: 59.92850, 30.32205</div>`)[0];
+                popup_f048960f0005ae0f6a66bb8d1da11f1f.setContent(html_02040c7eda21d72c343c758a29cc7c27);
+            
+        
+
+        marker_8765323b2209fb40943e4b2d5ff7dd80.bindPopup(popup_f048960f0005ae0f6a66bb8d1da11f1f)
+        ;
+
+        
+    
+    
+                marker_8765323b2209fb40943e4b2d5ff7dd80.setIcon(icon_9e3c0182536de67e495ccb0cd3f95a2b);
+            
+    
+            var marker_315a6e1871261aa3cae461f4315a249e = L.marker(
+                [59.928576, 30.321936],
+                {
+}
+            ).addTo(map_488c9ab794cb6649b9e3cc8e76c55a14);
+        
+    
+            var icon_04c653f6f1e364a0d3f8d1ef7ca22195 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b81ce0a6a3e230a457830506c7c81714 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fb8510249b1e2b4a63d1fc057a09c2ba = $(`<div id="html_fb8510249b1e2b4a63d1fc057a09c2ba" style="width: 100.0%; height: 100.0%;">Точка 9: 59.92858, 30.32194</div>`)[0];
+                popup_b81ce0a6a3e230a457830506c7c81714.setContent(html_fb8510249b1e2b4a63d1fc057a09c2ba);
+            
+        
+
+        marker_315a6e1871261aa3cae461f4315a249e.bindPopup(popup_b81ce0a6a3e230a457830506c7c81714)
+        ;
+
+        
+    
+    
+                marker_315a6e1871261aa3cae461f4315a249e.setIcon(icon_04c653f6f1e364a0d3f8d1ef7ca22195);
+            
+    
+            var marker_027150438987c239072f00d3ba7064c2 = L.marker(
+                [59.930348, 30.319283],
+                {
+}
+            ).addTo(map_488c9ab794cb6649b9e3cc8e76c55a14);
+        
+    
+            var icon_7f435bddceba588b1cd60ee5c3c91983 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fb72c12b035301c810dd036184b9f9da = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a6c45be8335c2f7034b683812635fc60 = $(`<div id="html_a6c45be8335c2f7034b683812635fc60" style="width: 100.0%; height: 100.0%;">Точка 10: 59.93035, 30.31928</div>`)[0];
+                popup_fb72c12b035301c810dd036184b9f9da.setContent(html_a6c45be8335c2f7034b683812635fc60);
+            
+        
+
+        marker_027150438987c239072f00d3ba7064c2.bindPopup(popup_fb72c12b035301c810dd036184b9f9da)
+        ;
+
+        
+    
+    
+                marker_027150438987c239072f00d3ba7064c2.setIcon(icon_7f435bddceba588b1cd60ee5c3c91983);
+            
+    
+            var marker_f3d284bf4faf80f89d5ddf9b52fb2c79 = L.marker(
+                [59.930564, 30.31896],
+                {
+}
+            ).addTo(map_488c9ab794cb6649b9e3cc8e76c55a14);
+        
+    
+            var icon_3d90aabc5a08f52cb8ea188eded24270 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3bf3f5d91f3df7a4ae17e3b237d44ce8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_97fc7c85cefc8b505708bb3490d3cc52 = $(`<div id="html_97fc7c85cefc8b505708bb3490d3cc52" style="width: 100.0%; height: 100.0%;">Точка 11: 59.93056, 30.31896</div>`)[0];
+                popup_3bf3f5d91f3df7a4ae17e3b237d44ce8.setContent(html_97fc7c85cefc8b505708bb3490d3cc52);
+            
+        
+
+        marker_f3d284bf4faf80f89d5ddf9b52fb2c79.bindPopup(popup_3bf3f5d91f3df7a4ae17e3b237d44ce8)
+        ;
+
+        
+    
+    
+                marker_f3d284bf4faf80f89d5ddf9b52fb2c79.setIcon(icon_3d90aabc5a08f52cb8ea188eded24270);
+            
+    
+            var marker_4e0137b87775f973f43f5aaddad91ef3 = L.marker(
+                [59.930887, 30.31848],
+                {
+}
+            ).addTo(map_488c9ab794cb6649b9e3cc8e76c55a14);
+        
+    
+            var icon_a27c741159afd9f1ac604ea398ecd3d8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e8545145d3a14f55cb3647566a9886f0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fe55457f18c9a6e73b7eaf5684b88845 = $(`<div id="html_fe55457f18c9a6e73b7eaf5684b88845" style="width: 100.0%; height: 100.0%;">Точка 12: 59.93089, 30.31848</div>`)[0];
+                popup_e8545145d3a14f55cb3647566a9886f0.setContent(html_fe55457f18c9a6e73b7eaf5684b88845);
+            
+        
+
+        marker_4e0137b87775f973f43f5aaddad91ef3.bindPopup(popup_e8545145d3a14f55cb3647566a9886f0)
+        ;
+
+        
+    
+    
+                marker_4e0137b87775f973f43f5aaddad91ef3.setIcon(icon_a27c741159afd9f1ac604ea398ecd3d8);
+            
+    
+            var marker_1ee3ccf005375d2b46fcf6915b27f672 = L.marker(
+                [59.932793, 30.315641],
+                {
+}
+            ).addTo(map_488c9ab794cb6649b9e3cc8e76c55a14);
+        
+    
+            var icon_4d8f20488033ea525e2e1811edea2aed = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_770d65c1e6ee0dbe73f0f8310ea250f4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c83b6f55d990e2c0889799002a22dded = $(`<div id="html_c83b6f55d990e2c0889799002a22dded" style="width: 100.0%; height: 100.0%;">Точка 13: 59.93279, 30.31564</div>`)[0];
+                popup_770d65c1e6ee0dbe73f0f8310ea250f4.setContent(html_c83b6f55d990e2c0889799002a22dded);
+            
+        
+
+        marker_1ee3ccf005375d2b46fcf6915b27f672.bindPopup(popup_770d65c1e6ee0dbe73f0f8310ea250f4)
+        ;
+
+        
+    
+    
+                marker_1ee3ccf005375d2b46fcf6915b27f672.setIcon(icon_4d8f20488033ea525e2e1811edea2aed);
+            
+    
+            var marker_47d1f3a8de299ca8553cf4e054dd6887 = L.marker(
+                [59.933179, 30.315062],
+                {
+}
+            ).addTo(map_488c9ab794cb6649b9e3cc8e76c55a14);
+        
+    
+            var icon_07811a10cd5849aed0771b22051e492f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1d1b397d464195601d30612f7c0463d0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e147dd9d70d24e5d293ecf925d2274f5 = $(`<div id="html_e147dd9d70d24e5d293ecf925d2274f5" style="width: 100.0%; height: 100.0%;">Точка 14: 59.93318, 30.31506</div>`)[0];
+                popup_1d1b397d464195601d30612f7c0463d0.setContent(html_e147dd9d70d24e5d293ecf925d2274f5);
+            
+        
+
+        marker_47d1f3a8de299ca8553cf4e054dd6887.bindPopup(popup_1d1b397d464195601d30612f7c0463d0)
+        ;
+
+        
+    
+    
+                marker_47d1f3a8de299ca8553cf4e054dd6887.setIcon(icon_07811a10cd5849aed0771b22051e492f);
+            
+    
+            var marker_032197e244cef703869aafd6e45023a1 = L.marker(
+                [59.934194, 30.313569],
+                {
+}
+            ).addTo(map_488c9ab794cb6649b9e3cc8e76c55a14);
+        
+    
+            var icon_d1c7bda90ae2ed2ccc2a8dfc3e26be9d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6e26cf9e4bdb60285d46ccbf622da221 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9d268f6196c992de5bba74f80fa3fc6e = $(`<div id="html_9d268f6196c992de5bba74f80fa3fc6e" style="width: 100.0%; height: 100.0%;">Точка 15: 59.93419, 30.31357</div>`)[0];
+                popup_6e26cf9e4bdb60285d46ccbf622da221.setContent(html_9d268f6196c992de5bba74f80fa3fc6e);
+            
+        
+
+        marker_032197e244cef703869aafd6e45023a1.bindPopup(popup_6e26cf9e4bdb60285d46ccbf622da221)
+        ;
+
+        
+    
+    
+                marker_032197e244cef703869aafd6e45023a1.setIcon(icon_d1c7bda90ae2ed2ccc2a8dfc3e26be9d);
+            
+    
+            var marker_a6dfb46de608e4fac345bde19ab3053c = L.marker(
+                [59.935259, 30.311944],
+                {
+}
+            ).addTo(map_488c9ab794cb6649b9e3cc8e76c55a14);
+        
+    
+            var icon_0e1d79e55c0452ca96f8cebe0af13d14 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_57ac36c37d0ed040c3324d11c7cc2fcf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_78e436790a5fc14f73147d348445439f = $(`<div id="html_78e436790a5fc14f73147d348445439f" style="width: 100.0%; height: 100.0%;">Точка 16: 59.93526, 30.31194</div>`)[0];
+                popup_57ac36c37d0ed040c3324d11c7cc2fcf.setContent(html_78e436790a5fc14f73147d348445439f);
+            
+        
+
+        marker_a6dfb46de608e4fac345bde19ab3053c.bindPopup(popup_57ac36c37d0ed040c3324d11c7cc2fcf)
+        ;
+
+        
+    
+    
+                marker_a6dfb46de608e4fac345bde19ab3053c.setIcon(icon_0e1d79e55c0452ca96f8cebe0af13d14);
+            
+    
+            var marker_19c69031268a4220ed9178716c1c8773 = L.marker(
+                [59.935301, 30.311861],
+                {
+}
+            ).addTo(map_488c9ab794cb6649b9e3cc8e76c55a14);
+        
+    
+            var icon_466eb2598088720e53a8f3f6589b7d83 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_54122440a92ec324be85de287d60ab1e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cc39fdb22ca711f745b1425b7d791879 = $(`<div id="html_cc39fdb22ca711f745b1425b7d791879" style="width: 100.0%; height: 100.0%;">Точка 17: 59.93530, 30.31186</div>`)[0];
+                popup_54122440a92ec324be85de287d60ab1e.setContent(html_cc39fdb22ca711f745b1425b7d791879);
+            
+        
+
+        marker_19c69031268a4220ed9178716c1c8773.bindPopup(popup_54122440a92ec324be85de287d60ab1e)
+        ;
+
+        
+    
+    
+                marker_19c69031268a4220ed9178716c1c8773.setIcon(icon_466eb2598088720e53a8f3f6589b7d83);
+            
+    
+            var marker_f587d998b15fd29d977d6aa3dba30519 = L.marker(
+                [59.936465, 30.310129],
+                {
+}
+            ).addTo(map_488c9ab794cb6649b9e3cc8e76c55a14);
+        
+    
+            var icon_b82f89d8f90e43125dd9d278a8871a98 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1fd3150bce300e43d76fb6734cafe0c7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6440c9e779c5a7553bb51a91e28e84c3 = $(`<div id="html_6440c9e779c5a7553bb51a91e28e84c3" style="width: 100.0%; height: 100.0%;">Точка 18: 59.93646, 30.31013</div>`)[0];
+                popup_1fd3150bce300e43d76fb6734cafe0c7.setContent(html_6440c9e779c5a7553bb51a91e28e84c3);
+            
+        
+
+        marker_f587d998b15fd29d977d6aa3dba30519.bindPopup(popup_1fd3150bce300e43d76fb6734cafe0c7)
+        ;
+
+        
+    
+    
+                marker_f587d998b15fd29d977d6aa3dba30519.setIcon(icon_b82f89d8f90e43125dd9d278a8871a98);
+            
+    
+            var marker_19af6f233084e11eb6831ee9eb5a3643 = L.marker(
+                [59.936979, 30.311463],
+                {
+}
+            ).addTo(map_488c9ab794cb6649b9e3cc8e76c55a14);
+        
+    
+            var icon_623f7169166409eedb884caa6a5a4f9a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3d5494eb2cb4ede73aa816b36c81dc0b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1e62e11bfae8d2b73eec1b1e2912f971 = $(`<div id="html_1e62e11bfae8d2b73eec1b1e2912f971" style="width: 100.0%; height: 100.0%;">Точка 19: 59.93698, 30.31146</div>`)[0];
+                popup_3d5494eb2cb4ede73aa816b36c81dc0b.setContent(html_1e62e11bfae8d2b73eec1b1e2912f971);
+            
+        
+
+        marker_19af6f233084e11eb6831ee9eb5a3643.bindPopup(popup_3d5494eb2cb4ede73aa816b36c81dc0b)
+        ;
+
+        
+    
+    
+                marker_19af6f233084e11eb6831ee9eb5a3643.setIcon(icon_623f7169166409eedb884caa6a5a4f9a);
+            
+    
+            var marker_5bea6b2b8668b0b383e8062e8ce9998c = L.marker(
+                [59.937294, 30.312281],
+                {
+}
+            ).addTo(map_488c9ab794cb6649b9e3cc8e76c55a14);
+        
+    
+            var icon_ed87378557dd1e41670a60b2ed864e9d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4cfa08d56dfbfde52cffafbba9c73d97 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6c2d9c4310695b9ed9abc7f1e46edb7f = $(`<div id="html_6c2d9c4310695b9ed9abc7f1e46edb7f" style="width: 100.0%; height: 100.0%;">Точка 20: 59.93729, 30.31228</div>`)[0];
+                popup_4cfa08d56dfbfde52cffafbba9c73d97.setContent(html_6c2d9c4310695b9ed9abc7f1e46edb7f);
+            
+        
+
+        marker_5bea6b2b8668b0b383e8062e8ce9998c.bindPopup(popup_4cfa08d56dfbfde52cffafbba9c73d97)
+        ;
+
+        
+    
+    
+                marker_5bea6b2b8668b0b383e8062e8ce9998c.setIcon(icon_ed87378557dd1e41670a60b2ed864e9d);
+            
+    
+            var marker_5e58610a03dd042d1b9d60da469faf90 = L.marker(
+                [59.937391, 30.312534],
+                {
+}
+            ).addTo(map_488c9ab794cb6649b9e3cc8e76c55a14);
+        
+    
+            var icon_02195ce80524030e839396cf3e43d692 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_eca175282884a49b2f876dc523ffc83d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9f40bcbf98953626513a81b9dbc07cf9 = $(`<div id="html_9f40bcbf98953626513a81b9dbc07cf9" style="width: 100.0%; height: 100.0%;">Точка 21: 59.93739, 30.31253</div>`)[0];
+                popup_eca175282884a49b2f876dc523ffc83d.setContent(html_9f40bcbf98953626513a81b9dbc07cf9);
+            
+        
+
+        marker_5e58610a03dd042d1b9d60da469faf90.bindPopup(popup_eca175282884a49b2f876dc523ffc83d)
+        ;
+
+        
+    
+    
+                marker_5e58610a03dd042d1b9d60da469faf90.setIcon(icon_02195ce80524030e839396cf3e43d692);
+            
+    
+            var marker_cd0119c76bc30fdb66bf69c0338e006d = L.marker(
+                [59.938616, 30.312116],
+                {
+}
+            ).addTo(map_488c9ab794cb6649b9e3cc8e76c55a14);
+        
+    
+            var icon_ba715b46f802766987ac5f1658d58daf = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_332afdaca8f8ade5c9e192f697979f42 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1e023745cd38f90a46d598671e3332ec = $(`<div id="html_1e023745cd38f90a46d598671e3332ec" style="width: 100.0%; height: 100.0%;">Точка 22: 59.93862, 30.31212</div>`)[0];
+                popup_332afdaca8f8ade5c9e192f697979f42.setContent(html_1e023745cd38f90a46d598671e3332ec);
+            
+        
+
+        marker_cd0119c76bc30fdb66bf69c0338e006d.bindPopup(popup_332afdaca8f8ade5c9e192f697979f42)
+        ;
+
+        
+    
+    
+                marker_cd0119c76bc30fdb66bf69c0338e006d.setIcon(icon_ba715b46f802766987ac5f1658d58daf);
+            
+    
+            var marker_e019ae6e039025707911a4f8ad858710 = L.marker(
+                [59.940027, 30.309957],
+                {
+}
+            ).addTo(map_488c9ab794cb6649b9e3cc8e76c55a14);
+        
+    
+            var icon_05fb0ebb61356dab5179a2f655974c45 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_108babc79a92b50e74266c9b2307027f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_80404b427a22faf2f2b17d008bfc614e = $(`<div id="html_80404b427a22faf2f2b17d008bfc614e" style="width: 100.0%; height: 100.0%;">Точка 23: 59.94003, 30.30996</div>`)[0];
+                popup_108babc79a92b50e74266c9b2307027f.setContent(html_80404b427a22faf2f2b17d008bfc614e);
+            
+        
+
+        marker_e019ae6e039025707911a4f8ad858710.bindPopup(popup_108babc79a92b50e74266c9b2307027f)
+        ;
+
+        
+    
+    
+                marker_e019ae6e039025707911a4f8ad858710.setIcon(icon_05fb0ebb61356dab5179a2f655974c45);
+            
+    
+            var marker_528545751e5337be229ef3bc1aeda3cc = L.marker(
+                [59.940127, 30.309802],
+                {
+}
+            ).addTo(map_488c9ab794cb6649b9e3cc8e76c55a14);
+        
+    
+            var icon_e47703778fa44bb87fa40830040aefd3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_eae800a827d63e6f2af07558e8f8e68e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_134799bd6fb372a99d763dd3ad44731a = $(`<div id="html_134799bd6fb372a99d763dd3ad44731a" style="width: 100.0%; height: 100.0%;">Точка 24: 59.94013, 30.30980</div>`)[0];
+                popup_eae800a827d63e6f2af07558e8f8e68e.setContent(html_134799bd6fb372a99d763dd3ad44731a);
+            
+        
+
+        marker_528545751e5337be229ef3bc1aeda3cc.bindPopup(popup_eae800a827d63e6f2af07558e8f8e68e)
+        ;
+
+        
+    
+    
+                marker_528545751e5337be229ef3bc1aeda3cc.setIcon(icon_e47703778fa44bb87fa40830040aefd3);
+            
+    
+            var marker_5edf615d2a3d53792b1af72cae18ac0b = L.marker(
+                [59.942141, 30.306821],
+                {
+}
+            ).addTo(map_488c9ab794cb6649b9e3cc8e76c55a14);
+        
+    
+            var icon_e9edf1681c897bd8cd2011b762c8d98f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_56c7a3134d18c20fab32bf45c03bf6ff = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3b5479415b21e67e3d85871f39018e63 = $(`<div id="html_3b5479415b21e67e3d85871f39018e63" style="width: 100.0%; height: 100.0%;">Точка 25: 59.94214, 30.30682</div>`)[0];
+                popup_56c7a3134d18c20fab32bf45c03bf6ff.setContent(html_3b5479415b21e67e3d85871f39018e63);
+            
+        
+
+        marker_5edf615d2a3d53792b1af72cae18ac0b.bindPopup(popup_56c7a3134d18c20fab32bf45c03bf6ff)
+        ;
+
+        
+    
+    
+                marker_5edf615d2a3d53792b1af72cae18ac0b.setIcon(icon_e9edf1681c897bd8cd2011b762c8d98f);
+            
+    
+            var marker_bef815eaefc0b08215f429b1d3d5b107 = L.marker(
+                [59.942185, 30.306794],
+                {
+}
+            ).addTo(map_488c9ab794cb6649b9e3cc8e76c55a14);
+        
+    
+            var icon_a5e4431d20436adc917246a88e32ed53 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b404741ee472be478a77c43443003e78 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e8ab5b06989f9f171fb75b8018540d49 = $(`<div id="html_e8ab5b06989f9f171fb75b8018540d49" style="width: 100.0%; height: 100.0%;">Точка 26: 59.94219, 30.30679</div>`)[0];
+                popup_b404741ee472be478a77c43443003e78.setContent(html_e8ab5b06989f9f171fb75b8018540d49);
+            
+        
+
+        marker_bef815eaefc0b08215f429b1d3d5b107.bindPopup(popup_b404741ee472be478a77c43443003e78)
+        ;
+
+        
+    
+    
+                marker_bef815eaefc0b08215f429b1d3d5b107.setIcon(icon_a5e4431d20436adc917246a88e32ed53);
+            
+    
+            var marker_910a6f9d215206ebe398fbc6993220d7 = L.marker(
+                [59.942417, 30.306653],
+                {
+}
+            ).addTo(map_488c9ab794cb6649b9e3cc8e76c55a14);
+        
+    
+            var icon_7df4a4ce403dfdba97f2b74c5fb579c1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_63dbe274336c201e4e8fd0f89515040d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6e36b12895cd52421e7df597b795d40f = $(`<div id="html_6e36b12895cd52421e7df597b795d40f" style="width: 100.0%; height: 100.0%;">Точка 27: 59.94242, 30.30665</div>`)[0];
+                popup_63dbe274336c201e4e8fd0f89515040d.setContent(html_6e36b12895cd52421e7df597b795d40f);
+            
+        
+
+        marker_910a6f9d215206ebe398fbc6993220d7.bindPopup(popup_63dbe274336c201e4e8fd0f89515040d)
+        ;
+
+        
+    
+    
+                marker_910a6f9d215206ebe398fbc6993220d7.setIcon(icon_7df4a4ce403dfdba97f2b74c5fb579c1);
+            
+    
+            var marker_5cb4f27337778eba444f67bd47130ea1 = L.marker(
+                [59.943308, 30.306329],
+                {
+}
+            ).addTo(map_488c9ab794cb6649b9e3cc8e76c55a14);
+        
+    
+            var icon_58d8d761fcb868f6510498cca42817fe = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_09ec16b4aac9e7da6474f3b3136643e3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_73d5d6b9a0a2ca25d4957640d7cd77b2 = $(`<div id="html_73d5d6b9a0a2ca25d4957640d7cd77b2" style="width: 100.0%; height: 100.0%;">Точка 28: 59.94331, 30.30633</div>`)[0];
+                popup_09ec16b4aac9e7da6474f3b3136643e3.setContent(html_73d5d6b9a0a2ca25d4957640d7cd77b2);
+            
+        
+
+        marker_5cb4f27337778eba444f67bd47130ea1.bindPopup(popup_09ec16b4aac9e7da6474f3b3136643e3)
+        ;
+
+        
+    
+    
+                marker_5cb4f27337778eba444f67bd47130ea1.setIcon(icon_58d8d761fcb868f6510498cca42817fe);
+            
+    
+            var marker_9cb4953ce7dbcb3c20efe600d6c83d6c = L.marker(
+                [59.944375, 30.304986],
+                {
+}
+            ).addTo(map_488c9ab794cb6649b9e3cc8e76c55a14);
+        
+    
+            var icon_9618182989130c78447033dc091437a7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a02dd0f4864b764979f905e2bbe2ddc4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a5877f3bf55f9ba52382398264d4068d = $(`<div id="html_a5877f3bf55f9ba52382398264d4068d" style="width: 100.0%; height: 100.0%;">Точка 29: 59.94438, 30.30499</div>`)[0];
+                popup_a02dd0f4864b764979f905e2bbe2ddc4.setContent(html_a5877f3bf55f9ba52382398264d4068d);
+            
+        
+
+        marker_9cb4953ce7dbcb3c20efe600d6c83d6c.bindPopup(popup_a02dd0f4864b764979f905e2bbe2ddc4)
+        ;
+
+        
+    
+    
+                marker_9cb4953ce7dbcb3c20efe600d6c83d6c.setIcon(icon_9618182989130c78447033dc091437a7);
+            
+    
+            var marker_4b48e487382c0c97697c1ba849035f7f = L.marker(
+                [59.944808, 30.30394],
+                {
+}
+            ).addTo(map_488c9ab794cb6649b9e3cc8e76c55a14);
+        
+    
+            var icon_f9660f685127abebe5ad67e007515acc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f774de053b29763d56046e110011158d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7ab62d848a774595ead993c9778697c6 = $(`<div id="html_7ab62d848a774595ead993c9778697c6" style="width: 100.0%; height: 100.0%;">Точка 30: 59.94481, 30.30394</div>`)[0];
+                popup_f774de053b29763d56046e110011158d.setContent(html_7ab62d848a774595ead993c9778697c6);
+            
+        
+
+        marker_4b48e487382c0c97697c1ba849035f7f.bindPopup(popup_f774de053b29763d56046e110011158d)
+        ;
+
+        
+    
+    
+                marker_4b48e487382c0c97697c1ba849035f7f.setIcon(icon_f9660f685127abebe5ad67e007515acc);
+            
+    
+            var marker_fb0781f1c8012629aa1e3ad49212c93e = L.marker(
+                [59.945007, 30.303276],
+                {
+}
+            ).addTo(map_488c9ab794cb6649b9e3cc8e76c55a14);
+        
+    
+            var icon_1b7650579a73e0a633bae3e2e1b99dbb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_af3b5afba709a7c6c0e713faf006a74b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7dd69819a1cd6859761edac5ab5fc30c = $(`<div id="html_7dd69819a1cd6859761edac5ab5fc30c" style="width: 100.0%; height: 100.0%;">Точка 31: 59.94501, 30.30328</div>`)[0];
+                popup_af3b5afba709a7c6c0e713faf006a74b.setContent(html_7dd69819a1cd6859761edac5ab5fc30c);
+            
+        
+
+        marker_fb0781f1c8012629aa1e3ad49212c93e.bindPopup(popup_af3b5afba709a7c6c0e713faf006a74b)
+        ;
+
+        
+    
+    
+                marker_fb0781f1c8012629aa1e3ad49212c93e.setIcon(icon_1b7650579a73e0a633bae3e2e1b99dbb);
+            
+    
+            var marker_2a34a1e9ed4bbbf0499f6d061891a96c = L.marker(
+                [59.94506, 30.302738],
+                {
+}
+            ).addTo(map_488c9ab794cb6649b9e3cc8e76c55a14);
+        
+    
+            var icon_47ed44b9e27262d3572f9a8eafbd14a1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0074f6d6e6ebc4599fcbcc6dae28f86c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a4ee77672410d202ec8a38329077679c = $(`<div id="html_a4ee77672410d202ec8a38329077679c" style="width: 100.0%; height: 100.0%;">Точка 32: 59.94506, 30.30274</div>`)[0];
+                popup_0074f6d6e6ebc4599fcbcc6dae28f86c.setContent(html_a4ee77672410d202ec8a38329077679c);
+            
+        
+
+        marker_2a34a1e9ed4bbbf0499f6d061891a96c.bindPopup(popup_0074f6d6e6ebc4599fcbcc6dae28f86c)
+        ;
+
+        
+    
+    
+                marker_2a34a1e9ed4bbbf0499f6d061891a96c.setIcon(icon_47ed44b9e27262d3572f9a8eafbd14a1);
+            
+    
+            var marker_a5184a2af3c255e45f2295471f6257e2 = L.marker(
+                [59.945274, 30.300352],
+                {
+}
+            ).addTo(map_488c9ab794cb6649b9e3cc8e76c55a14);
+        
+    
+            var icon_bc3b4b49a8bb9119439de14a037d0565 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e63f498a85005eb5bca77d75ff9cb034 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1e642860e3e304e523b743220b355f56 = $(`<div id="html_1e642860e3e304e523b743220b355f56" style="width: 100.0%; height: 100.0%;">Точка 33: 59.94527, 30.30035</div>`)[0];
+                popup_e63f498a85005eb5bca77d75ff9cb034.setContent(html_1e642860e3e304e523b743220b355f56);
+            
+        
+
+        marker_a5184a2af3c255e45f2295471f6257e2.bindPopup(popup_e63f498a85005eb5bca77d75ff9cb034)
+        ;
+
+        
+    
+    
+                marker_a5184a2af3c255e45f2295471f6257e2.setIcon(icon_bc3b4b49a8bb9119439de14a037d0565);
+            
+    
+            var marker_d718c49670ebe9aa17fcc496ec439072 = L.marker(
+                [59.945234, 30.300337],
+                {
+}
+            ).addTo(map_488c9ab794cb6649b9e3cc8e76c55a14);
+        
+    
+            var icon_eb28e7d3f108c629876d028f047b47cb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a3584958b09cfd1a49dcf9675f565966 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a863cbbe9b674c1e99292054ce156fbb = $(`<div id="html_a863cbbe9b674c1e99292054ce156fbb" style="width: 100.0%; height: 100.0%;">Точка 34: 59.94523, 30.30034</div>`)[0];
+                popup_a3584958b09cfd1a49dcf9675f565966.setContent(html_a863cbbe9b674c1e99292054ce156fbb);
+            
+        
+
+        marker_d718c49670ebe9aa17fcc496ec439072.bindPopup(popup_a3584958b09cfd1a49dcf9675f565966)
+        ;
+
+        
+    
+    
+                marker_d718c49670ebe9aa17fcc496ec439072.setIcon(icon_eb28e7d3f108c629876d028f047b47cb);
+            
+    
+            var marker_45885f82678c9f25f554b5e13d3d855d = L.marker(
+                [59.944391, 30.299974],
+                {
+}
+            ).addTo(map_488c9ab794cb6649b9e3cc8e76c55a14);
+        
+    
+            var icon_ba76cda4c15ff8c0974efaf7cfc64c43 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b43e8792296f77f8afe2112943fffd3b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f1101d01282319cecfb3eebc15da411b = $(`<div id="html_f1101d01282319cecfb3eebc15da411b" style="width: 100.0%; height: 100.0%;">Точка 35: 59.94439, 30.29997</div>`)[0];
+                popup_b43e8792296f77f8afe2112943fffd3b.setContent(html_f1101d01282319cecfb3eebc15da411b);
+            
+        
+
+        marker_45885f82678c9f25f554b5e13d3d855d.bindPopup(popup_b43e8792296f77f8afe2112943fffd3b)
+        ;
+
+        
+    
+    
+                marker_45885f82678c9f25f554b5e13d3d855d.setIcon(icon_ba76cda4c15ff8c0974efaf7cfc64c43);
+            
+    
+            var marker_284ac136296f5311d0dfdef5a0eafa1f = L.marker(
+                [59.943911, 30.298031],
+                {
+}
+            ).addTo(map_488c9ab794cb6649b9e3cc8e76c55a14);
+        
+    
+            var icon_3fd5cc9516875f61f2b7f91ff8d5da9f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bc817f37cf85fb12e23afb1ce5f7be47 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_46ce2686a205d3afed60a6f68f652e1f = $(`<div id="html_46ce2686a205d3afed60a6f68f652e1f" style="width: 100.0%; height: 100.0%;">Точка 36: 59.94391, 30.29803</div>`)[0];
+                popup_bc817f37cf85fb12e23afb1ce5f7be47.setContent(html_46ce2686a205d3afed60a6f68f652e1f);
+            
+        
+
+        marker_284ac136296f5311d0dfdef5a0eafa1f.bindPopup(popup_bc817f37cf85fb12e23afb1ce5f7be47)
+        ;
+
+        
+    
+    
+                marker_284ac136296f5311d0dfdef5a0eafa1f.setIcon(icon_3fd5cc9516875f61f2b7f91ff8d5da9f);
+            
+    
+            var marker_d9cc01daeef5299edd5a02afe1c187f1 = L.marker(
+                [59.943832, 30.297713],
+                {
+}
+            ).addTo(map_488c9ab794cb6649b9e3cc8e76c55a14);
+        
+    
+            var icon_9eff88bb6a8ebf028917d3f512a42642 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3241aac83f13151f6f134b939288808d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_06a85e585fde60a9ac5a44853fb716c2 = $(`<div id="html_06a85e585fde60a9ac5a44853fb716c2" style="width: 100.0%; height: 100.0%;">Точка 37: 59.94383, 30.29771</div>`)[0];
+                popup_3241aac83f13151f6f134b939288808d.setContent(html_06a85e585fde60a9ac5a44853fb716c2);
+            
+        
+
+        marker_d9cc01daeef5299edd5a02afe1c187f1.bindPopup(popup_3241aac83f13151f6f134b939288808d)
+        ;
+
+        
+    
+    
+                marker_d9cc01daeef5299edd5a02afe1c187f1.setIcon(icon_9eff88bb6a8ebf028917d3f512a42642);
+            
+    
+            var marker_c6e81b136104c7302d947c0b0bc3547a = L.marker(
+                [59.943606, 30.296803],
+                {
+}
+            ).addTo(map_488c9ab794cb6649b9e3cc8e76c55a14);
+        
+    
+            var icon_e90723710a46942b74042fd08fe7b3b8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e8b680e7435e408acf2323b7087cfc38 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_abf736f69ccc08ed30a58824e96aeb9a = $(`<div id="html_abf736f69ccc08ed30a58824e96aeb9a" style="width: 100.0%; height: 100.0%;">Точка 38: 59.94361, 30.29680</div>`)[0];
+                popup_e8b680e7435e408acf2323b7087cfc38.setContent(html_abf736f69ccc08ed30a58824e96aeb9a);
+            
+        
+
+        marker_c6e81b136104c7302d947c0b0bc3547a.bindPopup(popup_e8b680e7435e408acf2323b7087cfc38)
+        ;
+
+        
+    
+    
+                marker_c6e81b136104c7302d947c0b0bc3547a.setIcon(icon_e90723710a46942b74042fd08fe7b3b8);
+            
+    
+            var marker_a2d3a7bf51975f46768a57362b5d6a68 = L.marker(
+                [59.943522, 30.296477],
+                {
+}
+            ).addTo(map_488c9ab794cb6649b9e3cc8e76c55a14);
+        
+    
+            var icon_0b143e3a506b01c6aac691df539cdffa = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_332b1c7d729b375792fefcd8dbd96284 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0e2f61274d0397f03b3c573af424cbbe = $(`<div id="html_0e2f61274d0397f03b3c573af424cbbe" style="width: 100.0%; height: 100.0%;">Финиш: 59.94352, 30.29648</div>`)[0];
+                popup_332b1c7d729b375792fefcd8dbd96284.setContent(html_0e2f61274d0397f03b3c573af424cbbe);
+            
+        
+
+        marker_a2d3a7bf51975f46768a57362b5d6a68.bindPopup(popup_332b1c7d729b375792fefcd8dbd96284)
+        ;
+
+        
+    
+    
+                marker_a2d3a7bf51975f46768a57362b5d6a68.setIcon(icon_0b143e3a506b01c6aac691df539cdffa);
+            
+    
+            var poly_line_485e07290005043e92ae36ff9201a1e9 = L.polyline(
+                [[59.924723, 30.338697], [59.924326, 30.337682], [59.92669, 30.332097], [59.926072, 30.330484], [59.92515, 30.328093], [59.924907, 30.327453], [59.925408, 30.326673], [59.928502, 30.322051], [59.928576, 30.321936], [59.930348, 30.319283], [59.930564, 30.31896], [59.930887, 30.31848], [59.932793, 30.315641], [59.933179, 30.315062], [59.934194, 30.313569], [59.935259, 30.311944], [59.935301, 30.311861], [59.936465, 30.310129], [59.936979, 30.311463], [59.937294, 30.312281], [59.937391, 30.312534], [59.938616, 30.312116], [59.940027, 30.309957], [59.940127, 30.309802], [59.942141, 30.306821], [59.942185, 30.306794], [59.942417, 30.306653], [59.943308, 30.306329], [59.944375, 30.304986], [59.944808, 30.30394], [59.945007, 30.303276], [59.94506, 30.302738], [59.945274, 30.300352], [59.945234, 30.300337], [59.944391, 30.299974], [59.943911, 30.298031], [59.943832, 30.297713], [59.943606, 30.296803], [59.943522, 30.296477]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_488c9ab794cb6649b9e3cc8e76c55a14);
+        
+    
+            poly_line_485e07290005043e92ae36ff9201a1e9.bindTooltip(
+                `<div>
+                     Маршрут
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+</script>
+</html>

@@ -1,0 +1,28 @@
+# Окружения
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Системное
+.DS_Store
+Thumbs.db
+
+# Данные (не кладём большие датасеты в гит)
+data/
+*.csv
+*.parquet
+*.h5
+# при необходимости оставить мелкий пример: !data/sample.csv
+
+# IDE
+.idea/
+.vscode/
+
+# Логи/артефакты экспериментов
+*.log
+mlruns/
